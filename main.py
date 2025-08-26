@@ -6,7 +6,7 @@ import math
 app = FastAPI()
 history = []
 
-openai.api_key = "your-openai-api-key"
+openai.api_key = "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"
 
 class Query(BaseModel):
     input: str
