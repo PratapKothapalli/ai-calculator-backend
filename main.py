@@ -11,6 +11,11 @@ openai.api_key = "sk-proj-vBawzqHyFs-YHORRhXyCshFO9wArEwLP-x0h-GjmtB2D_w1_eqTQ0L
 class Query(BaseModel):
     input: str
 
+# ✅ Welcome route
+@app.get("/")
+def read_root():
+    return {"message": "Welcome to the AI Calculator API"}
+
 @app.post("/calculate")
 async def calculate(query: Query):
     user_input = query.input
